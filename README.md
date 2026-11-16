@@ -2,8 +2,8 @@
 
 ## Identitas Mahasiswa
 
-- Nama             : Azhis Fauzan Prasetiyo
-- NIM              : 2305101010
+- Nama             : Adi Rifai Widodo
+- NIM              : 2305101034
 - Kelas            : 7B
 - Program Studi    : Teknik Informatika
 - Mata Kuliah      : Mobile Programming
@@ -19,16 +19,16 @@ selama satu semester.
 
 | Pertemuan | Topik | Source Code dan Screenshot |
 |---|---|---|
-| 01 | [Arsitektur Android](./pertemuan-01/) | [modul-1](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-01) |
-| 02 | [Layout Android](./pertemuan-02/) | [modul-2](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-02) |
-| 03 | [Gaya dan Tema Android](./pertemuan-03/) | [modul-3](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-03) |
-| 04 | [Activity Android](./pertemuan-04/) | [modul-4](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-04) |
-| 05 | [Intent Android](./pertemuan-05/) | [modul-5](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-05) |
-| 06 | [Fragment Android](./pertemuan-06/) | [modul-6](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-06) |
-| 07 | [Database Android](./pertemuan-07/) | [modul-7](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-07) |
-| 08 | [Web service Android](./pertemuan-08/) | [modul-8](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-08) |
-| 09 | [Publikasi Android](./pertemuan-09/) | [modul-9](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-09) |
-| 10 | [Sensor Android](./pertemuan-10/) | [modul-10](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B/tree/main/modul-0) |
+| 01 | [Arsitektur Android](./pertemuan-01/) | [modul-1](https://github.com/Jarwo093/2305101034_AdiRifaiW._7B/tree/main/modul-01) |
+| 02 | [Layout Android](./pertemuan-02/) | [modul-2](https://github.com/Jarwo093/2305101034_AdiRifaiW_7B/tree/main/modul-02) |
+| 03 | [Gaya dan Tema Android](./pertemuan-03/) | [modul-3](https://github.com/Jarwo093/2305101034_AdiRifaiW._7B/tree/main/modul-03) |
+| 04 | [Activity Android](./pertemuan-04/) | [modul-4](https://github.com/Jarwo093/2305101034_AdiRifaiW_7B/tree/main/modul-04) |
+| 05 | [Intent Android](./pertemuan-05/) | [modul-5](https://github.com/Jarwo093/2305101034_AdiRifaiW_7B/tree/main/modul-05) |
+| 06 | [Fragment Android](./pertemuan-06/) | [modul-6](https://github.com/Jarwo093/2305101034_AdiRifaiW_7B/tree/main/modul-06) |
+| 07 | [Database Android](./pertemuan-07/) | [modul-7](https://github.com/Jarwo093/2305101034_AdiRifaiW_7B/tree/main/modul-07) |
+| 08 | [Web service Android](./pertemuan-08/) | [modul-8](https://github.com/Jarwo093/2305101034_AdiRifaiW._7B/tree/main/modul-08) |
+| 09 | [Publikasi Android](./pertemuan-09/) | [modul-9](https://github.com/Jarwo093/2305101034_AdiRifaiW_7B/tree/main/modul-09) |
+| 10 | [Sensor Android](./pertemuan-10/) | [modul-10](https://github.com/Jarwo093/2305101034_AdiRifaiW_7B/tree/main/modul-0) |
 
 ## Cara Menjalankan Aplikasi
 
@@ -46,7 +46,7 @@ Pastikan perangkat komputer Anda telah terinstal:
 ### 2. Clone Repositori
 Buka terminal atau Git Bash, lalu jalankan perintah berikut untuk mengunduh proyek:
 ```bash
-git clone [https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B.git](https://github.com/AzhisFauzan/2305101010_AzhisFauzanP_7B.git)
+git clone [https://github.com/Jarwo093/2305101034_AdiRifaiW_7B.git](https://github.com/Jarwo093/2305101034_AdiRifaiW_7B.git)
 cd praktikum-mobile-programming
 ```
 
